@@ -1,0 +1,548 @@
+{
+  "latest_period": {
+    "year": 2024,
+    "quarter": 4
+  },
+  "latest_totals": {
+    "transactions": 28219255839,
+    "transaction_amount": 35998800884597.0,
+    "registered_users": 586756452,
+    "app_opens": 40416377679,
+    "insurance_transactions": 1475429,
+    "insurance_amount": 2293956286.0
+  },
+  "top_states_latest": [
+    {
+      "kind": "transaction",
+      "parent_state": null,
+      "entity_level": "state",
+      "year": 2024,
+      "quarter": 4,
+      "entity_name": "Karnataka",
+      "metric_type": "TOTAL",
+      "transaction_count": 3455056424,
+      "transaction_amount": 4151819803822.0,
+      "avg_ticket_size": 1201.6648338886866
+    },
+    {
+      "kind": "transaction",
+      "parent_state": null,
+      "entity_level": "state",
+      "year": 2024,
+      "quarter": 4,
+      "entity_name": "Maharashtra",
+      "metric_type": "TOTAL",
+      "transaction_count": 3634231839,
+      "transaction_amount": 4151028450887.0,
+      "avg_ticket_size": 1142.2024336315326
+    },
+    {
+      "kind": "transaction",
+      "parent_state": null,
+      "entity_level": "state",
+      "year": 2024,
+      "quarter": 4,
+      "entity_name": "Telangana",
+      "metric_type": "TOTAL",
+      "transaction_count": 2822451603,
+      "transaction_amount": 3859050535418.0,
+      "avg_ticket_size": 1367.2689839273746
+    },
+    {
+      "kind": "transaction",
+      "parent_state": null,
+      "entity_level": "state",
+      "year": 2024,
+      "quarter": 4,
+      "entity_name": "Andhra Pradesh",
+      "metric_type": "TOTAL",
+      "transaction_count": 2296445544,
+      "transaction_amount": 3452015568966.0,
+      "avg_ticket_size": 1503.199402217569
+    },
+    {
+      "kind": "transaction",
+      "parent_state": null,
+      "entity_level": "state",
+      "year": 2024,
+      "quarter": 4,
+      "entity_name": "Uttar Pradesh",
+      "metric_type": "TOTAL",
+      "transaction_count": 2544890265,
+      "transaction_amount": 3214106522459.0,
+      "avg_ticket_size": 1262.9646812920635
+    },
+    {
+      "kind": "transaction",
+      "parent_state": null,
+      "entity_level": "state",
+      "year": 2024,
+      "quarter": 4,
+      "entity_name": "Rajasthan",
+      "metric_type": "TOTAL",
+      "transaction_count": 2043469547,
+      "transaction_amount": 2793049371408.0,
+      "avg_ticket_size": 1366.8172229473405
+    },
+    {
+      "kind": "transaction",
+      "parent_state": null,
+      "entity_level": "state",
+      "year": 2024,
+      "quarter": 4,
+      "entity_name": "Bihar",
+      "metric_type": "TOTAL",
+      "transaction_count": 1559667675,
+      "transaction_amount": 2098927476047.0,
+      "avg_ticket_size": 1345.7530150113548
+    },
+    {
+      "kind": "transaction",
+      "parent_state": null,
+      "entity_level": "state",
+      "year": 2024,
+      "quarter": 4,
+      "entity_name": "Madhya Pradesh",
+      "metric_type": "TOTAL",
+      "transaction_count": 1685401835,
+      "transaction_amount": 2003305068845.0,
+      "avg_ticket_size": 1188.6216255632592
+    },
+    {
+      "kind": "transaction",
+      "parent_state": null,
+      "entity_level": "state",
+      "year": 2024,
+      "quarter": 4,
+      "entity_name": "West Bengal",
+      "metric_type": "TOTAL",
+      "transaction_count": 1227135682,
+      "transaction_amount": 1810100029406.0,
+      "avg_ticket_size": 1475.0610351871424
+    },
+    {
+      "kind": "transaction",
+      "parent_state": null,
+      "entity_level": "state",
+      "year": 2024,
+      "quarter": 4,
+      "entity_name": "Odisha",
+      "metric_type": "TOTAL",
+      "transaction_count": 1143097568,
+      "transaction_amount": 1305457593239.0,
+      "avg_ticket_size": 1142.03514186726
+    }
+  ],
+  "top_states_by_avg_ticket": [
+    {
+      "kind": "transaction",
+      "parent_state": null,
+      "entity_level": "state",
+      "year": 2024,
+      "quarter": 4,
+      "entity_name": "Manipur",
+      "metric_type": "TOTAL",
+      "transaction_count": 5750423,
+      "transaction_amount": 12061708556.0,
+      "avg_ticket_size": 2097.53413896682
+    },
+    {
+      "kind": "transaction",
+      "parent_state": null,
+      "entity_level": "state",
+      "year": 2024,
+      "quarter": 4,
+      "entity_name": "Ladakh",
+      "metric_type": "TOTAL",
+      "transaction_count": 5711284,
+      "transaction_amount": 10854417654.0,
+      "avg_ticket_size": 1900.5214333589433
+    },
+    {
+      "kind": "transaction",
+      "parent_state": null,
+      "entity_level": "state",
+      "year": 2024,
+      "quarter": 4,
+      "entity_name": "Nagaland",
+      "metric_type": "TOTAL",
+      "transaction_count": 7921552,
+      "transaction_amount": 13959098676.0,
+      "avg_ticket_size": 1762.167145529058
+    },
+    {
+      "kind": "transaction",
+      "parent_state": null,
+      "entity_level": "state",
+      "year": 2024,
+      "quarter": 4,
+      "entity_name": "Mizoram",
+      "metric_type": "TOTAL",
+      "transaction_count": 2702443,
+      "transaction_amount": 4461162922.0,
+      "avg_ticket_size": 1650.7889054459242
+    },
+    {
+      "kind": "transaction",
+      "parent_state": null,
+      "entity_level": "state",
+      "year": 2024,
+      "quarter": 4,
+      "entity_name": "Andhra Pradesh",
+      "metric_type": "TOTAL",
+      "transaction_count": 2296445544,
+      "transaction_amount": 3452015568966.0,
+      "avg_ticket_size": 1503.199402217569
+    },
+    {
+      "kind": "transaction",
+      "parent_state": null,
+      "entity_level": "state",
+      "year": 2024,
+      "quarter": 4,
+      "entity_name": "West Bengal",
+      "metric_type": "TOTAL",
+      "transaction_count": 1227135682,
+      "transaction_amount": 1810100029406.0,
+      "avg_ticket_size": 1475.0610351871424
+    },
+    {
+      "kind": "transaction",
+      "parent_state": null,
+      "entity_level": "state",
+      "year": 2024,
+      "quarter": 4,
+      "entity_name": "Andaman & Nicobar Islands",
+      "metric_type": "TOTAL",
+      "transaction_count": 6063900,
+      "transaction_amount": 8920944773.0,
+      "avg_ticket_size": 1471.156314088293
+    },
+    {
+      "kind": "transaction",
+      "parent_state": null,
+      "entity_level": "state",
+      "year": 2024,
+      "quarter": 4,
+      "entity_name": "Punjab",
+      "metric_type": "TOTAL",
+      "transaction_count": 199509220,
+      "transaction_amount": 289125652032.0,
+      "avg_ticket_size": 1449.1844137930066
+    },
+    {
+      "kind": "transaction",
+      "parent_state": null,
+      "entity_level": "state",
+      "year": 2024,
+      "quarter": 4,
+      "entity_name": "Sikkim",
+      "metric_type": "TOTAL",
+      "transaction_count": 8916870,
+      "transaction_amount": 12641101398.0,
+      "avg_ticket_size": 1417.6612867519657
+    },
+    {
+      "kind": "transaction",
+      "parent_state": null,
+      "entity_level": "state",
+      "year": 2024,
+      "quarter": 4,
+      "entity_name": "Tripura",
+      "metric_type": "TOTAL",
+      "transaction_count": 15945159,
+      "transaction_amount": 22409905268.0,
+      "avg_ticket_size": 1405.4363000080464
+    }
+  ],
+  "category_mix_latest": [
+    {
+      "category": "Peer-to-peer payments",
+      "transaction_count": 9368204284,
+      "transaction_amount": 26633866936498.0
+    },
+    {
+      "category": "Merchant payments",
+      "transaction_count": 17419191808,
+      "transaction_amount": 8081429560226.0
+    },
+    {
+      "category": "Recharge & bill payments",
+      "transaction_count": 1392529171,
+      "transaction_amount": 1255972669825.0
+    },
+    {
+      "category": "Financial Services",
+      "transaction_count": 32113340,
+      "transaction_amount": 18162331751.0
+    },
+    {
+      "category": "Others",
+      "transaction_count": 7217236,
+      "transaction_amount": 9369386297.0
+    }
+  ],
+  "annual_growth": [
+    {
+      "year": 2018,
+      "transaction_count": 1080206945,
+      "transaction_amount": 1623059287665.715,
+      "amount_growth_pct": NaN,
+      "count_growth_pct": NaN
+    },
+    {
+      "year": 2019,
+      "transaction_count": 4079836517,
+      "transaction_amount": 6276717231740.627,
+      "amount_growth_pct": 286.721377305188,
+      "count_growth_pct": 277.69026906228606
+    },
+    {
+      "year": 2020,
+      "transaction_count": 7973993463,
+      "transaction_amount": 14641222339967.264,
+      "amount_growth_pct": 133.2624172701028,
+      "count_growth_pct": 95.44884776077905
+    },
+    {
+      "year": 2021,
+      "transaction_count": 19288489296,
+      "transaction_amount": 34598892073909.793,
+      "amount_growth_pct": 136.311499617505,
+      "count_growth_pct": 141.89246436556803
+    },
+    {
+      "year": 2022,
+      "transaction_count": 39301426326,
+      "transaction_amount": 64266648451451.23,
+      "amount_growth_pct": 85.74770635477424,
+      "count_growth_pct": 103.75585522993877
+    },
+    {
+      "year": 2023,
+      "transaction_count": 64257337706,
+      "transaction_amount": 94492373915074.0,
+      "amount_growth_pct": 47.03174382347961,
+      "count_growth_pct": 63.49874219066276
+    },
+    {
+      "year": 2024,
+      "transaction_count": 99303614318,
+      "transaction_amount": 129624867569317.0,
+      "amount_growth_pct": 37.180242382119324,
+      "count_growth_pct": 54.54050519856437
+    }
+  ],
+  "insurance_trend": [
+    {
+      "year": 2020,
+      "quarter": 2,
+      "transaction_count": 185348,
+      "transaction_amount": 33732166.0
+    },
+    {
+      "year": 2020,
+      "quarter": 3,
+      "transaction_count": 354284,
+      "transaction_amount": 89495076.0
+    },
+    {
+      "year": 2020,
+      "quarter": 4,
+      "transaction_count": 248626,
+      "transaction_amount": 170979933.0
+    },
+    {
+      "year": 2021,
+      "quarter": 1,
+      "transaction_count": 318119,
+      "transaction_amount": 206307024.0
+    },
+    {
+      "year": 2021,
+      "quarter": 2,
+      "transaction_count": 363989,
+      "transaction_amount": 295066678.0
+    },
+    {
+      "year": 2021,
+      "quarter": 3,
+      "transaction_count": 374867,
+      "transaction_amount": 342403352.0
+    },
+    {
+      "year": 2021,
+      "quarter": 4,
+      "transaction_count": 526327,
+      "transaction_amount": 655431877.0
+    },
+    {
+      "year": 2022,
+      "quarter": 1,
+      "transaction_count": 617606,
+      "transaction_amount": 887447241.0
+    },
+    {
+      "year": 2022,
+      "quarter": 2,
+      "transaction_count": 630758,
+      "transaction_amount": 857034846.0
+    },
+    {
+      "year": 2022,
+      "quarter": 3,
+      "transaction_count": 806491,
+      "transaction_amount": 1054717869.0
+    },
+    {
+      "year": 2022,
+      "quarter": 4,
+      "transaction_count": 1035364,
+      "transaction_amount": 1439762739.0
+    },
+    {
+      "year": 2023,
+      "quarter": 1,
+      "transaction_count": 923173,
+      "transaction_amount": 1408801224.0
+    },
+    {
+      "year": 2023,
+      "quarter": 2,
+      "transaction_count": 893850,
+      "transaction_amount": 1347399873.0
+    },
+    {
+      "year": 2023,
+      "quarter": 3,
+      "transaction_count": 1010211,
+      "transaction_amount": 1445234680.0
+    },
+    {
+      "year": 2023,
+      "quarter": 4,
+      "transaction_count": 1159063,
+      "transaction_amount": 1855299766.0
+    },
+    {
+      "year": 2024,
+      "quarter": 1,
+      "transaction_count": 1273789,
+      "transaction_amount": 1931955654.0
+    },
+    {
+      "year": 2024,
+      "quarter": 2,
+      "transaction_count": 1105041,
+      "transaction_amount": 1759627894.0
+    },
+    {
+      "year": 2024,
+      "quarter": 3,
+      "transaction_count": 1213629,
+      "transaction_amount": 1941265641.0
+    },
+    {
+      "year": 2024,
+      "quarter": 4,
+      "transaction_count": 1475429,
+      "transaction_amount": 2293956286.0
+    }
+  ],
+  "device_mix_latest": [
+    {
+      "state": null,
+      "granularity": "state",
+      "year": 2022,
+      "quarter": 1,
+      "brand": "Xiaomi",
+      "user_count": 88426997,
+      "user_percentage": 0.2371003160459078
+    },
+    {
+      "state": null,
+      "granularity": "state",
+      "year": 2022,
+      "quarter": 1,
+      "brand": "Vivo",
+      "user_count": 77224616,
+      "user_percentage": 0.20706324404665546
+    },
+    {
+      "state": null,
+      "granularity": "state",
+      "year": 2022,
+      "quarter": 1,
+      "brand": "Samsung",
+      "user_count": 65886728,
+      "user_percentage": 0.17666283558211032
+    },
+    {
+      "state": null,
+      "granularity": "state",
+      "year": 2022,
+      "quarter": 1,
+      "brand": "Oppo",
+      "user_count": 49093857,
+      "user_percentage": 0.13163591895597906
+    },
+    {
+      "state": null,
+      "granularity": "state",
+      "year": 2022,
+      "quarter": 1,
+      "brand": "Realme",
+      "user_count": 32685615,
+      "user_percentage": 0.08764031245632897
+    },
+    {
+      "state": null,
+      "granularity": "state",
+      "year": 2022,
+      "quarter": 1,
+      "brand": "Others",
+      "user_count": 25835848,
+      "user_percentage": 0.06927395404046159
+    },
+    {
+      "state": null,
+      "granularity": "state",
+      "year": 2022,
+      "quarter": 1,
+      "brand": "Apple",
+      "user_count": 10780434,
+      "user_percentage": 0.028905700693556857
+    },
+    {
+      "state": null,
+      "granularity": "state",
+      "year": 2022,
+      "quarter": 1,
+      "brand": "OnePlus",
+      "user_count": 7974546,
+      "user_percentage": 0.021382241182776228
+    },
+    {
+      "state": null,
+      "granularity": "state",
+      "year": 2022,
+      "quarter": 1,
+      "brand": "Motorola",
+      "user_count": 5610140,
+      "user_percentage": 0.015042532396093801
+    },
+    {
+      "state": null,
+      "granularity": "state",
+      "year": 2022,
+      "quarter": 1,
+      "brand": "Huawei",
+      "user_count": 4882972,
+      "user_percentage": 0.013092768540396307
+    }
+  ],
+  "device_period": {
+    "year": 2022,
+    "quarter": 1
+  }
+}
